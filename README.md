@@ -62,3 +62,4 @@ Set the Drive on the master to around 1 or 2 and leave it there for a full week 
 Softube Tape is a commercial plug-in from Softube AB. Product names and trademarks belong to their respective owners. This page is an independent write-up, not an official Softube publication, and the opinions above reflect one user's experience.
 
 <!-- m:4115e76f07 -->
+
